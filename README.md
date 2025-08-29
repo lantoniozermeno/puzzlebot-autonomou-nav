@@ -25,7 +25,7 @@ This project implements an autonomous navigation and object detection system for
 ## Dependencies
 
 ```bash
-# ROS2 (example: Humble)
+# ROS2 (Humble)
 sudo apt install ros-humble-desktop
 
 # OpenCV and dependencies
